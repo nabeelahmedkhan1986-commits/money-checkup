@@ -1,0 +1,17 @@
+{
+  "name": "Money Check-Up",
+  "short_name": "Money Check-Up",
+  "description": "A calm 2-minute UK money check-up. No logins, no bank links, no jargon.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#112331",
+  "theme_color": "#112331",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
